@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ==========================================================
+  TREKX BLOG POST TEMPLATE
+  1. Search the file for "REPLACE" and fill in every spot.
+  2. Duplicate this file for each new post. Name it like: venue-name-city-wedding-film.html
+  3. This page is INDEXABLE on purpose (no noindex). Do not add one.
+  ========================================================== -->
+
+<!-- REPLACE: Title pattern: Wedding Film at [Venue], [City] | Trekx Studios  (keep under ~60 characters) -->
+<title>Wedding Film at [The Oaks at Duncan Lane], [Pala, CA] | Trekx Studios</title>
+<!-- REPLACE: 140-155 characters. Mention venue, city, and what the post covers. -->
+<meta name="description" content="A cinematic wedding film from [The Oaks at Duncan Lane] in [Pala, CA]. See the full film, the story of the day, and the vendors who made it happen.">
+<!-- REPLACE: full URL of this post -->
+<link rel="canonical" href="https://trekxstudios.com/the-oaks-at-duncan-lane">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+
+<!-- Social sharing preview. REPLACE the image with a 1200x630 still from the film. -->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Wedding Film at [The Oaks at Duncan Lane], [Pala, CA]">
+<meta property="og:description" content="A cinematic wedding film from [The Oaks at Duncan Lane].">
+<meta property="og:url" content="https://trekxstudios.com/blog/REPLACE-slug">
+<meta property="og:image" content="https://trekxstudios.com/blog/images/REPLACE-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Search engine data. REPLACE every value. uploadDate is the day you published, format YYYY-MM-DD. -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"BlogPosting",
+      "headline":"Wedding Film at [Venue Name], [City, ST]",
+      "description":"A cinematic wedding film from [Venue Name] in [City, ST].",
+      "image":"https://trekxstudios.com/blog/images/REPLACE-og.jpg",
+      "datePublished":"2026-01-01",
+      "dateModified":"2026-01-01",
+      "mainEntityOfPage":"https://trekxstudios.com/blog/REPLACE-slug",
+      "author":{"@type":"Person","name":"Ryan","url":"https://trekxstudios.com"},
+      "publisher":{"@type":"Organization","name":"Trekx Studios","url":"https://trekxstudios.com"},
+      "contentLocation":{"@type":"Place","name":"[Venue Name]","address":"[City, ST]"}
+    },
+    {
+      "@type":"VideoObject",
+      "name":"Wedding Film at [Venue Name]",
+      "description":"Wedding film from [Venue Name] in [City, ST].",
+      "thumbnailUrl":"https://trekxstudios.com/blog/images/REPLACE-poster.jpg",
+      "uploadDate":"2026-01-01",
+      "embedUrl":"https://player.vimeo.com/video/REPLACE"
+    }
+  ]
+}
+</script>
+
+<style>
+/* ==========================================================
+   Same look as the landing page. Every class is prefixed trx-
+   Change colors and fonts ONLY in :root
+   ========================================================== */
+:root{
+  --trx-bg:#141516;
+  --trx-surface:#1d1f21;
+  --trx-line:#2e3134;
+  --trx-text:#ECE8E1;
+  --trx-muted:#A9A69F;
+  --trx-green:#00E676;
+  --trx-green-ink:#06240f;
+  --trx-font-display:Georgia,"Times New Roman",serif;
+  --trx-font-body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --trx-radius:14px;
+  --trx-max:1040px;
+  --trx-read:42rem; /* comfortable reading width for the story text */
+}
+.trx-page,.trx-page *,.trx-page *::before,.trx-page *::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body.trx-page{margin:0;background:var(--trx-bg);color:var(--trx-text);font-family:var(--trx-font-body);font-size:1.0625rem;line-height:1.65;-webkit-font-smoothing:antialiased}
+.trx-page img,.trx-page video,.trx-page iframe{max-width:100%;display:block}
+.trx-page h1,.trx-page h2,.trx-page h3{font-family:var(--trx-font-display);font-weight:600;line-height:1.15;margin:0 0 .6em;letter-spacing:-.01em}
+.trx-page p{margin:0 0 1.1em}
+.trx-page a{color:var(--trx-green)}
+.trx-wrap{max-width:var(--trx-max);margin:0 auto;padding:0 1.25rem}
+.trx-read{max-width:var(--trx-read);margin-inline:auto}
+.trx-section{padding:3rem 0}
+.trx-section--tint{background:var(--trx-surface);border-block:1px solid var(--trx-line)}
+.trx-h2{font-size:clamp(1.6rem,5vw,2.2rem)}
+.trx-lead{color:var(--trx-muted)}
+.trx-page :focus-visible{outline:3px solid var(--trx-green);outline-offset:3px}
+
+/* buttons */
+.trx-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.85rem 1.8rem;border:0;border-radius:999px;background:var(--trx-green);color:var(--trx-green-ink)!important;font:700 1.05rem/1 var(--trx-font-body);text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease}
+.trx-btn:hover{transform:translateY(-1px);box-shadow:0 8px 28px rgba(0,230,118,.28)}
+.trx-btn--block{width:100%}
+.trx-btn--ghost{background:transparent;color:var(--trx-text)!important;border:1.5px solid var(--trx-green);min-height:44px;padding:.6rem 1.2rem;font-size:.95rem}
+.trx-btn--ghost:hover{background:rgba(0,230,118,.1);box-shadow:none}
+
+/* top bar + breadcrumb */
+.trx-bar{padding:1rem 1.25rem;text-align:center;font-family:var(--trx-font-display);font-size:1.15rem;letter-spacing:.02em;position:relative;z-index:3}
+.trx-bar a{color:var(--trx-text);text-decoration:none}
+.trx-crumbs{font-size:.9rem;color:var(--trx-muted);padding:.25rem 0 1rem;text-align:center}
+.trx-crumbs a{color:var(--trx-muted)}
+
+/* hero banner: framed on mobile, full background on desktop */
+.trx-hero{position:relative;padding-bottom:2.5rem;text-align:center}
+.trx-hero .trx-hero__title{font-size:clamp(1.9rem,7vw,3.2rem);max-width:20ch;margin-inline:auto}
+.trx-hero .trx-hero__sub{color:var(--trx-muted);max-width:34rem;margin-inline:auto}
+.trx-hero__media{margin:1.25rem -1.25rem;aspect-ratio:16/9;background:#000;position:relative}
+.trx-hero__video,.trx-hero__img{width:100%;height:100%;object-fit:cover}
+@media (min-width:900px){
+  .trx-hero{min-height:70vh;display:flex;align-items:center;overflow:hidden}
+  .trx-hero__media{position:absolute;inset:0;margin:0;aspect-ratio:auto;z-index:0}
+  .trx-hero__media::after{content:"";position:absolute;inset:0;background:rgba(20,21,22,.62)}
+  .trx-hero .trx-wrap{width:100%}
+  .trx-hero__top{position:relative;z-index:2;max-width:44rem;margin-inline:auto}
+}
+
+/* quick facts */
+.trx-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--trx-line);border:1px solid var(--trx-line);border-radius:var(--trx-radius);overflow:hidden;margin:0}
+.trx-facts div{background:var(--trx-surface);padding:1rem 1.1rem}
+.trx-facts dt{color:var(--trx-muted);font-size:.9rem}
+.trx-facts dd{margin:.15rem 0 0;font-weight:600}
+@media (min-width:700px){.trx-facts{grid-template-columns:repeat(4,1fr)}}
+
+/* film */
+.trx-film{position:relative;aspect-ratio:16/9;border-radius:var(--trx-radius);overflow:hidden;background:#000;border:1px solid var(--trx-line)}
+.trx-film__poster{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#000 center/cover no-repeat;cursor:pointer}
+.trx-film__play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:rgba(0,0,0,.25);cursor:pointer}
+.trx-film__play span{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;background:var(--trx-green);color:var(--trx-green-ink);font-size:1.6rem;padding-left:5px}
+.trx-film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.trx-caption{margin:.8rem 0 0;color:var(--trx-muted);font-size:.95rem;text-align:center}
+
+/* story text + inline media breaks */
+.trx-story h2{margin-top:1.6em}
+.trx-story h2:first-child{margin-top:0}
+.trx-break{margin:2rem auto;max-width:var(--trx-max)}
+.trx-break figure{margin:0}
+.trx-break img,.trx-break video{width:100%;border-radius:var(--trx-radius);border:1px solid var(--trx-line);background:#000;aspect-ratio:16/9;object-fit:cover}
+.trx-pair{display:grid;gap:1rem}
+.trx-pair img{aspect-ratio:4/5}
+@media (min-width:700px){.trx-pair{grid-template-columns:1fr 1fr}}
+.trx-pullquote{margin:2rem auto;max-width:var(--trx-read);padding:1.2rem 1.4rem;border-left:3px solid var(--trx-green);background:var(--trx-surface);border-radius:0 var(--trx-radius) var(--trx-radius) 0;font-family:var(--trx-font-display);font-size:1.25rem;line-height:1.45}
+.trx-pullquote cite{display:block;margin-top:.6rem;font:normal .95rem var(--trx-font-body);color:var(--trx-muted)}
+
+/* in-post call to action */
+.trx-cta{max-width:var(--trx-read);margin:2.5rem auto;padding:1.5rem;border:1px solid var(--trx-green);border-radius:var(--trx-radius);background:var(--trx-surface);text-align:center;box-shadow:0 10px 34px rgba(0,230,118,.12)}
+.trx-cta h3{font-size:1.4rem}
+.trx-cta p{color:var(--trx-muted)}
+
+/* vendor cards */
+.trx-vendors{display:grid;gap:1rem;margin-top:1.5rem}
+.trx-vendor{display:flex;flex-direction:column;gap:.9rem;background:var(--trx-bg);border:1px solid var(--trx-line);border-radius:var(--trx-radius);padding:1.2rem}
+.trx-vendor__role{color:var(--trx-muted);font-size:.92rem;margin:0}
+.trx-vendor__name{font-family:var(--trx-font-display);font-size:1.25rem;margin:0}
+.trx-vendor .trx-btn{margin-top:auto;align-self:flex-start}
+@media (min-width:700px){.trx-vendors{grid-template-columns:repeat(3,1fr)}}
+
+/* related posts */
+.trx-related{display:grid;gap:1rem;margin-top:1.5rem}
+.trx-related a{display:block;text-decoration:none;color:var(--trx-text);background:var(--trx-surface);border:1px solid var(--trx-line);border-radius:var(--trx-radius);overflow:hidden}
+.trx-related img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.trx-related span{display:block;padding:1rem 1.1rem;font-family:var(--trx-font-display);font-size:1.1rem}
+@media (min-width:700px){.trx-related{grid-template-columns:repeat(3,1fr)}}
+
+/* faq */
+.trx-faq details{border-bottom:1px solid var(--trx-line);padding:1rem 0}
+.trx-faq summary{cursor:pointer;font-weight:600;list-style:none}
+.trx-faq summary::-webkit-details-marker{display:none}
+.trx-faq summary::after{content:"+";float:right;color:var(--trx-green);font-size:1.3rem;line-height:1}
+.trx-faq details[open] summary::after{content:"\2212"}
+.trx-faq p{margin:.7rem 0 0;color:var(--trx-muted)}
+
+/* footer + sticky */
+.trx-footer{padding:2rem 1.25rem 6rem;text-align:center;color:var(--trx-muted);font-size:.92rem}
+.trx-sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom,0px));background:rgba(20,21,22,.94);backdrop-filter:blur(10px);border-top:1px solid var(--trx-line);transform:translateY(110%);transition:transform .25s ease}
+.trx-sticky.trx-is-on{transform:none}
+@media (min-width:700px){.trx-sticky{display:none}.trx-footer{padding-bottom:2.5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.trx-btn,.trx-sticky{transition:none}}
+</style>
+</head>
+
+<body class="trx-page">
+
+<div class="trx-bar"><a href="/">Trekx Studios</a></div>
+
+<!-- ================= HERO BANNER =================
+     Use ONE: a muted 10-20 second loop (video) OR a single still (img).
+     To use a still, delete the <video> block and uncomment the <img>.
+     Keep the loop MP4 under ~3 MB. -->
+<header class="trx-hero">
+  <div class="trx-wrap">
+    <div class="trx-hero__top">
+      <nav class="trx-crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a> / <a href="/blog/">Wedding Films</a> / [Venue Name]
+      </nav>
+      <!-- REPLACE: H1 should contain venue + city. Keep one H1 per page. -->
+      <h1 class="trx-hero__title">A Wedding Film at [Venue Name] in [City, ST]</h1>
+      <!-- REPLACE: one sentence highlight of the day. -->
+      <p class="trx-hero__sub">[Couple names] said yes in [season, year], and this is how the day looked and felt.</p>
+    </div>
+    <div class="trx-hero__media">
+      <video class="trx-hero__video" autoplay muted loop playsinline preload="metadata" poster="images/REPLACE-hero-poster.jpg">
+        <source src="images/REPLACE-hero-loop.mp4" type="video/mp4">
+      </video>
+      <!-- <img class="trx-hero__img" src="images/REPLACE-hero.jpg" alt="[Couple names] at [Venue Name] in [City, ST]" width="1600" height="900"> -->
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= QUICK FACTS ================= -->
+<section class="trx-section" style="padding-bottom:0">
+  <div class="trx-wrap">
+    <dl class="trx-facts">
+      <div><dt>Venue</dt><dd>[Venue Name]</dd></div>
+      <div><dt>Location</dt><dd>[City, ST]</dd></div>
+      <div><dt>Season</dt><dd>[Fall 2026]</dd></div>
+      <div><dt>Coverage</dt><dd>[6 hours, Signature]</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= FULL FILM ================= -->
+<section class="trx-section" id="film">
+  <div class="trx-wrap">
+    <h2 class="trx-h2" style="text-align:center">Watch the full Wedding Film</h2>
+    <div class="trx-film" id="trxFilm">
+      <button class="trx-film__poster" type="button" aria-label="Play the Wedding Film" style="background-image:url('images/REPLACE-film-poster.jpg')"></button>
+      <button class="trx-film__play" type="button" aria-label="Play the Wedding Film"><span>&#9654;</span></button>
+    </div>
+    <!-- REPLACE: 1-2 sentences: couple, venue, the moment people always mention. -->
+    <p class="trx-caption">[Couple names] at [Venue Name]. [The moment people always mention.]</p>
+  </div>
+</section>
+
+<!-- ================= STORY =================
+     Aim for 300-600 words of real writing. This is what search engines read.
+     Mention the venue name and city naturally 2-3 times. Don't stuff it.
+     Use H2s for each part (the venue, the day, the moments). -->
+<section class="trx-section trx-section--tint">
+  <div class="trx-wrap">
+    <article class="trx-read trx-story">
+      <h2 class="trx-h2">The day at [Venue Name]</h2>
+      <p>REPLACE: Open with the couple and the setting. What made this venue special? What did it look like at the time of day you filmed?</p>
+      <p>REPLACE: Describe how the day was laid out and where the light and the moments happened. This is useful for couples who are considering the same venue.</p>
+    </article>
+
+    <!-- BREAK 1: one wide still or short silent loop. Delete the one you don't use. -->
+    <div class="trx-break">
+      <figure>
+        <img src="images/REPLACE-still-1.jpg" alt="[Describe the moment], [Venue Name], [City, ST]" width="1600" height="900" loading="lazy">
+        <!-- OR a short loop:
+        <video autoplay muted loop playsinline preload="none" poster="images/REPLACE-clip-poster.jpg"><source src="images/REPLACE-clip-1.mp4" type="video/mp4"></video> -->
+        <figcaption class="trx-caption">REPLACE: short caption</figcaption>
+      </figure>
+    </div>
+
+    <article class="trx-read trx-story">
+      <h2 class="trx-h2">The moments that stood out</h2>
+      <p>REPLACE: The ceremony, the first look, the toasts, the dance floor. Whatever people talked about afterward.</p>
+    </article>
+
+    <!-- OPTIONAL pull quote from the couple. Delete if you don't have one. -->
+    <blockquote class="trx-pullquote">
+      &ldquo;REPLACE with a real quote from the couple.&rdquo;
+      <cite>First name, month and year</cite>
+    </blockquote>
+
+    <!-- BREAK 2: two vertical stills side by side -->
+    <div class="trx-break trx-pair">
+      <img src="images/REPLACE-still-2.jpg" alt="[Describe], [Venue Name]" width="800" height="1000" loading="lazy">
+      <img src="images/REPLACE-still-3.jpg" alt="[Describe], [Venue Name]" width="800" height="1000" loading="lazy">
+    </div>
+
+    <article class="trx-read trx-story">
+      <h2 class="trx-h2">Filming at [Venue Name]: what couples should know</h2>
+      <p>REPLACE: Practical, honest notes about the venue. Lighting, ceremony location, timing, drone rules. This is the section couples search for.</p>
+    </article>
+
+    <!-- MID-POST CALL TO ACTION -->
+    <div class="trx-cta">
+      <h3>Getting married at [Venue Name]?</h3>
+      <p>Send your date and I'll confirm availability and reply personally.</p>
+      <a class="trx-btn" href="https://trekxstudios.com/weddingbooking?utm_source=blog&amp;utm_medium=post&amp;utm_campaign=REPLACE-slug&amp;utm_content=mid" data-trx-cta="mid">Check my date</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VENUE AND VENDORS =================
+     One card per vendor. Copy a whole <div class="trx-vendor"> block to add more.
+     Link buttons go to the vendor's real website. -->
+<section class="trx-section" id="vendors">
+  <div class="trx-wrap">
+    <h2 class="trx-h2" style="text-align:center">Venue &amp; vendors</h2>
+    <p class="trx-lead" style="text-align:center">The people who made this day happen. Tap a button to visit their site.</p>
+    <div class="trx-vendors">
+      <div class="trx-vendor">
+        <div><p class="trx-vendor__role">Venue</p><p class="trx-vendor__name">[Venue Name]</p></div>
+        <a class="trx-btn trx-btn--ghost" href="https://REPLACE-venue-site.com" target="_blank" rel="noopener">Visit [Venue Name]</a>
+      </div>
+      <div class="trx-vendor">
+        <div><p class="trx-vendor__role">Florist</p><p class="trx-vendor__name">[Vendor Name]</p></div>
+        <a class="trx-btn trx-btn--ghost" href="https://REPLACE-vendor-site.com" target="_blank" rel="noopener">Visit [Vendor Name]</a>
+      </div>
+      <div class="trx-vendor">
+        <div><p class="trx-vendor__role">DJ</p><p class="trx-vendor__name">[Vendor Name]</p></div>
+        <a class="trx-btn trx-btn--ghost" href="https://REPLACE-vendor-site.com" target="_blank" rel="noopener">Visit [Vendor Name]</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ (venue specific) ================= -->
+<section class="trx-section trx-section--tint">
+  <div class="trx-wrap trx-faq">
+    <h2 class="trx-h2">Questions about filming at [Venue Name]</h2>
+    <details><summary>Do you film weddings at [Venue Name]?</summary><p>REPLACE: Yes. Add one or two specifics about the venue and how you plan coverage there.</p></details>
+    <details><summary>Is drone footage allowed at [Venue Name]?</summary><p>REPLACE: Venue and airspace rules vary. Say what you know about this venue.</p></details>
+    <details><summary>How much does a wedding film cost?</summary><p>Wedding Films start at $2,400. Packages depend on your coverage hours, date, and venue. <a href="https://trekxstudios.com/weddingbooking">See packages and check your date.</a></p></details>
+  </div>
+</section>
+
+<!-- ================= RELATED POSTS =================
+     Link 2-3 other posts, ideally nearby venues or the same city. -->
+<section class="trx-section">
+  <div class="trx-wrap">
+    <h2 class="trx-h2" style="text-align:center">More Wedding Films</h2>
+    <div class="trx-related">
+      <a href="/blog/REPLACE-post-1"><img src="images/REPLACE-related-1.jpg" alt="" loading="lazy"><span>[Other Venue], [City]</span></a>
+      <a href="/blog/REPLACE-post-2"><img src="images/REPLACE-related-2.jpg" alt="" loading="lazy"><span>[Other Venue], [City]</span></a>
+      <a href="/blog/REPLACE-post-3"><img src="images/REPLACE-related-3.jpg" alt="" loading="lazy"><span>[Other Venue], [City]</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= END CTA ================= -->
+<section class="trx-section trx-section--tint">
+  <div class="trx-wrap">
+    <div class="trx-cta" style="margin:0 auto">
+      <h3>Want a film like this for your day?</h3>
+      <p>I film and edit every wedding myself. Send your date and venue and I'll reply personally.</p>
+      <a class="trx-btn" href="https://trekxstudios.com/weddingbooking?utm_source=blog&amp;utm_medium=post&amp;utm_campaign=REPLACE-slug&amp;utm_content=end" data-trx-cta="end">Check my date</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="trx-footer">&copy; Trekx Studios, LLC 2026</footer>
+
+<div class="trx-sticky" id="trxSticky"><a class="trx-btn trx-btn--block" href="https://trekxstudios.com/weddingbooking?utm_source=blog&amp;utm_medium=post&amp;utm_campaign=REPLACE-slug&amp;utm_content=sticky" data-trx-cta="sticky">Check my date</a></div>
+
+<script>
+(function(){
+  /* ===== SETTINGS: edit this per post ===== */
+  var FILM_EMBED_URL = 'https://player.vimeo.com/video/REPLACE?autoplay=1&autopause=0';
+
+  function track(name,data){
+    if(typeof fbq!=='function')return;
+    fbq('trackCustom',name,data||{});
+  }
+
+  /* reduced motion: stop autoplaying loops */
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    document.querySelectorAll('video[autoplay]').forEach(function(v){v.removeAttribute('autoplay');v.pause();});
+  }
+
+  /* CTA clicks */
+  document.querySelectorAll('[data-trx-cta]').forEach(function(el){
+    el.addEventListener('click',function(){track('BlogCTAClick',{location:el.getAttribute('data-trx-cta')});});
+  });
+
+  /* film loads only on click, keeps the page fast */
+  var film=document.getElementById('trxFilm');
+  film.addEventListener('click',function(){
+    if(film.querySelector('iframe'))return;
+    var f=document.createElement('iframe');
+    f.src=FILM_EMBED_URL;f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.title='Wedding Film';
+    film.innerHTML='';film.appendChild(f);
+    track('BlogFilmPlay');
+  });
+
+  /* sticky mobile CTA: show after the hero, hide near the end CTA */
+  var sticky=document.getElementById('trxSticky'),hero=document.querySelector('.trx-hero'),endCta=document.querySelector('[data-trx-cta="end"]');
+  var pastHero=false,onEnd=false;
+  function upd(){sticky.classList.toggle('trx-is-on',pastHero&&!onEnd);}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){pastHero=!e[0].isIntersecting;upd();}).observe(hero);
+    new IntersectionObserver(function(e){onEnd=e[0].isIntersecting;upd();}).observe(endCta);
+  }
+})();
+</script>
+</body>
+</html>
